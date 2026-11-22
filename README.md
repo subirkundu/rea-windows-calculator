@@ -28,7 +28,7 @@ Using the REA CLI and inspection tools on the system:
      * `CalculatorApp.ViewModel.winmd` (Metadata definitions for ViewModels, Commands, Enums)
      * `AppxManifest.xml` (Declaration of activatable classes and extensions)
 
-2. **Artifact & Header Analysis (`rea inspect-artifact` & `rea inspect-pe-imports`):**
+2. **Artifact & Header Analysis ( `rea inspect-artifact` & `rea inspect-pe-imports` ):**
    * Recovered PE architecture: `PE32+ amd64` (64-bit).
    * `CalculatorApp.exe` imports `CalculatorApp.dll` with shim entrypoint `RHBinder__ShimExeMain`.
    * Recovered `NETNATIVEBUILDINFO` embedded resource showing compilation with the .NET Native toolchain (`ilc.exe`, `rhbind.exe`) and WinUI controls (`Microsoft.UI.Xaml`).
