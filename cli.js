@@ -58,6 +58,7 @@ rl.on('line', (line) => {
   if (!trimmed) {
     rl.prompt();
     return;
+
   }
   try {
     const calc = new CalcEngine(Mode.SCIENTIFIC);
@@ -76,7 +77,8 @@ rl.on('line', (line) => {
     }
     calc.calculate();
     console.log(`= ${calc.getPrimaryDisplay()}`);
-  } catch (err) {
+  } catch (err) 
+  {
     console.log(`Error: ${err.message}`);
   }
   rl.prompt();
