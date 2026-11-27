@@ -77,10 +77,13 @@ rl.on('line', (line) => {
     }
     calc.calculate();
     console.log(`= ${calc.getPrimaryDisplay()}`);
-  } catch (err) 
+  } 
+  catch (err) 
+
   {
     console.log(`Error: ${err.message}`);
   }
+
   rl.prompt();
 
 });
