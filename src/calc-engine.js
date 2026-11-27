@@ -5,11 +5,13 @@
  */
 
 export const Mode = {
+
   STANDARD: 'Standard',
   SCIENTIFIC: 'Scientific'
 };
 
 export const Operator = {
+  
   ADD: 'Add',
   SUBTRACT: 'Subtract',
   MULTIPLY: 'Multiply',
@@ -21,6 +23,7 @@ export const Operator = {
 };
 
 export const UnaryOperator = {
+
   PERCENT: 'Percent',
   RECIPROCAL: 'Invert',     // 1/x
   SQUARE: 'Power2',          // x^2
@@ -43,6 +46,7 @@ export const UnaryOperator = {
 };
 
 export class CalcEngine {
+
   constructor(mode = Mode.STANDARD) {
     this.mode = mode;
     this.currentInput = '0';
@@ -60,6 +64,7 @@ export class CalcEngine {
   }
 
   setMode(mode) {
+    
     if (this.mode !== mode) {
       this.mode = mode;
       this.clear();
