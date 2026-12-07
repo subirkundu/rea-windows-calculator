@@ -196,6 +196,7 @@ export class CalcEngine {
   }
 
   calculate() {
+    
     if (this.isError) return;
 
     const currentNum = parseFloat(this.currentInput);
