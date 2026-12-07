@@ -117,6 +117,6 @@ Runs unit tests for basic arithmetic, unary calculations, memory storage, scient
 ---
 
 ## 📄 License
-This project is open-source under the [MIT License](LICENSE).
+This project is open-source under the [ MIT License ](LICENSE).
 Windows Calculator is a trademark and copyright of Microsoft Corporation.
 Reverse engineering analysis was conducted using [morluto/rea](https://github.com/morluto/rea).
