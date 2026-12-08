@@ -140,13 +140,14 @@ export class CalcEngine {
   }
 
   clearEntry() {
-    
+
     this.currentInput = '0';
     this.isError = false;
     this.errorMessage = '';
   }
 
   clear() {
+
     this.currentInput = '0';
     this.storedValue = null;
     this.pendingOperator = null;
@@ -156,6 +157,7 @@ export class CalcEngine {
     this.hasJustCalculated = false;
     this.isError = false;
     this.errorMessage = '';
+    
   }
 
   // --- Binary Operations ---
