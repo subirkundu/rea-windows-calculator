@@ -95,7 +95,7 @@ export class CalcEngine {
     } else {
       if (this.currentInput.replace(/[-,.]/g, '').length < 16) {
         this.currentInput += digit.toString();
-        
+
       }
     }
   }
@@ -140,6 +140,7 @@ export class CalcEngine {
   }
 
   clearEntry() {
+    
     this.currentInput = '0';
     this.isError = false;
     this.errorMessage = '';
