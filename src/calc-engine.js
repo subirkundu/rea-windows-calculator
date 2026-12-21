@@ -197,6 +197,7 @@ export class CalcEngine {
       this.expressionTokens = [this.scientificTokens.map(t => t.symbol || this._formatDisplay(t.value)).join(' ')];
       this.isWaitingForOperand = true;
     }
+
   }
 
   calculate() {
@@ -220,6 +221,7 @@ export class CalcEngine {
         this.hasJustCalculated = true;
         this.isWaitingForOperand = false;
       }
+      
     } else {
       // Scientific Mode evaluation
       if (this.scientificTokens.length > 0) {
